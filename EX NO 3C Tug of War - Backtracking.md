@@ -32,8 +32,8 @@ Constraints:
 ## Program:
 ```
 /*
-Developed by: SURYAMALAR V
-Register Number:  212223230224
+Developed by: Bhuvaneshwaran H
+Register Number:  212223240018
 */
 
 import java.util.Scanner;
